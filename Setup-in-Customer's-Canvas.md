@@ -12,7 +12,6 @@ To make the app work, you need products. We have prepared a few products to work
 
 ### Upload assets to Customer's Canvas Hub
 First, you need to [upload assets](https://customerscanvas.com/help/admin-guide/manage-assets/intro.html) to your tenant storage. 
-> There are several demo templates attached to the article.
 
 Assets are the data used by Customer's Canvas to implement various web-to-print scenarios. They include designs, fonts, images, and some other types.
 
