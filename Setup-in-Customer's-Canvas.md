@@ -1,9 +1,54 @@
 To make the app work, you need products. We have prepared a few products to work with, but you can delete them and create your own. Next, they need to be correctly linked to your tenant on the [Customer's Canvas Hub](https://customerscanvashub.com/). This is a very important part because our setup is quite complex.
 
-1. [Create a product via the backend API](#create-a-product-via-the-backend-api)
-2. [Create a product in our system, then create options](#create-a-product-in-our-system)
-3. [Establish a connection of this product with the portal product by a unique identifier](#establish-a-connection-of-this-product-with-the-portal-product-by-a-unique-identifier)
-4. [Connect designs and mockups to options.](#connect-designs-and-mockups-to-options)
+- [Upload assets to Customer's Canvas Hub](#upload-assets-to-customer-s-canvas-hub)
+- [Create a product in our system](#create-a-product-in-our-system)
+  * [Create a product](#create-a-product)
+  * [Configure options and variants](#configure-options-and-variants)
+  * [Connect designs and mockups to options](#connect-designs-and-mockups-to-options)
+  * [Add design custom fields (optional)](#add-design-custom-fields--optional-)
+- [Create a product via the backend API](#create-a-product-via-the-backend-api)
+- [Establish a connection of this product with the portal product by a unique identifier](#establish-a-connection-of-this-product-with-the-portal-product-by-a-unique-identifier)
+- [Let's check if the product is connected](#let-s-check-if-the-product-is-connected)
+
+### Upload assets to Customer's Canvas Hub
+First, you need to [upload assets](https://customerscanvas.com/help/admin-guide/manage-assets/intro.html) to your tenant storage. 
+> There are several demo templates attached to the article.
+
+Assets are the data used by Customer's Canvas to implement various web-to-print scenarios. They include designs, fonts, images, and some other types.
+
+You can manage these data in the Assets section of BackOffice. Your assets are separated by data type there, but the way you organize them, manipulate files, and so on is the same for all asset types. It is explained in detail in the [File manager](https://customerscanvas.com/help/admin-guide/manage-assets/file-manager.html) article.
+   ![image](https://github.com/user-attachments/assets/bf805d12-22f9-45e3-abff-ebefea565d74)
+
+### Create a product in our system
+
+Before you start creating products, we recommend that you read the documentation on [PIM Module](https://customerscanvas.com/help/admin-guide/pim/intro.html)
+#### Create a product
+You need to create a product in the application with PIM products in Customer's Canvas:
+
+![image](https://github.com/user-attachments/assets/4e2e5ebe-402b-481c-9eda-fdcb8eb64b0d)
+Fill in the fields: **Name**, **Description** and select **Personalization workflow** and **Processing pipeline**
+
+#### Configure options and variants
+Configure [Options](https://customerscanvas.com/help/admin-guide/pim/editing-options.html) and [Variants](https://customerscanvas.com/help/admin-guide/pim/variants.html) for products.
+
+   ![Editing product options](https://github.com/user-attachments/assets/da806ef5-71c0-4ea2-9d6e-6e59839eb77b)
+
+#### Connect designs and mockups to options
+Next, you need to connect designs and mockups to variants [Connect designs and mockups](https://customerscanvas.com/help/admin-guide/pim/connecting-assets-to-products.html) to the products.
+To connect assets to your product, navigate to Products, click the ellipsis, and then select Asset connections.
+
+   ![pim-asset-connection](https://github.com/user-attachments/assets/bb14cd88-c39b-4f11-bff5-9ad710688124)
+
+Here you see asset connections for this product. There are two tabs: Designs and Mockups. In these tabs, you can manipulate the correspondent assets.
+To generate preview images, you need to upload mockups of special types to the Customer's Canvas assets.
+
+#### Add design custom fields (optional)
+You can also add a description to the product variant, for this you need to add a custom field with a description to the designs. Navigate to the **Designs** section, right-click a design, click **Properties** > **Fields** > **Add** > **Custom Field**, enter **description** to the **key** and corresponding text to the **value**. This description will be displayed on the **Choose a Template** page.
+
+![Editing custom fields of a design](https://github.com/user-attachments/assets/e567ab80-4d37-488b-a106-7130f81cb3a5)
+
+
+For more details about setting up products in Customer's Canvas, refer to the [documentation](https://customerscanvas.com/help/admin-guide/pim/creating-products.html).
 
 ### Create a product via the backend API
 To create a product, you need to send a request for its creation to the Backend API, the easiest way to do this is through Swagger. To open it, add `/swagger` to the base URL Backend.  e.g.`http://localhost:8092/swagger`.
@@ -18,14 +63,6 @@ Next, send a POST request to the endpoint: `/api/direct-mail/v1/products` with b
 ```
 In response you will receive a model of the created product, remember its id, we will need it later.
 
-### Create a product in our system
-You need to create a product in the application with PIM products in Customer's Canvas:
-
-![image](https://github.com/user-attachments/assets/4e2e5ebe-402b-481c-9eda-fdcb8eb64b0d)
-Fill in the fields: **Name**, **Description** and select **Personalization workflow** and **Processing pipeline**
-
-Find out more about [PIM Module](https://customerscanvas.com/help/admin-guide/pim/intro.html) in our documentation
-
 ### Establish a connection of this product with the portal product by a unique identifier
 You need to associate products in the application with PIM products in Customer's Canvas:
 
@@ -35,22 +72,6 @@ You need to associate products in the application with PIM products in Customer'
 
    ![Editing product link](https://github.com/user-attachments/assets/8b4c6396-ba80-455f-a42e-557a743ec906)
 
-3. Configure [Options](https://customerscanvas.com/help/admin-guide/pim/editing-options.html) and [Variants](https://customerscanvas.com/help/admin-guide/pim/variants.html) for products.
-
-     ![Editing product options](https://github.com/user-attachments/assets/da806ef5-71c0-4ea2-9d6e-6e59839eb77b)
-
-### Connect designs and mockups to options
-Next, you need to connect designs and mockups to variants [Connect designs and mockups](https://customerscanvas.com/help/admin-guide/pim/connecting-assets-to-products.html) to the products.
-To connect assets to your product, navigate to Products, click the ellipsis, and then select Asset connections.
-
-   ![pim-asset-connection](https://github.com/user-attachments/assets/bb14cd88-c39b-4f11-bff5-9ad710688124)
-
-Here you see asset connections for this product. There are two tabs: Designs and Mockups. In these tabs, you can manipulate the correspondent assets.
-To generate preview images, you need to upload mockups of special types to the Customer's Canvas assets.
-
-You can also add a description to the product variant, for this you need to add a custom field with a description to the designs. Navigate to the **Designs** section, right-click a design, click **Properties** > **Fields** > **Add** > **Custom Field**, enter **description** to the **key** and corresponding text to the **value**. This description will be displayed on the **Choose a Template** page.
-
-![Editing custom fields of a design](https://github.com/user-attachments/assets/e567ab80-4d37-488b-a106-7130f81cb3a5)
-
-
-For more details about setting up products in Customer's Canvas, refer to the [documentation](https://customerscanvas.com/help/admin-guide/pim/creating-products.html).
+### Let's check if the product is connected
+If you have done everything correctly, the product you have created will appear on the Setup screen of the application.
+![image](https://github.com/user-attachments/assets/f98e1446-2da2-4628-a41f-0bb3255ec86e)
