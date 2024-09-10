@@ -1,4 +1,3 @@
-# Getting Started
 ## Customer's Canvas tenant
 
 For integration with Customer's Canvas, you need:
