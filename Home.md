@@ -5,5 +5,5 @@ It showcases the best practices of integrating Customer's Canvas Hub with a Nuxt
 To learn how to set up and run the sample, refer to the docs.
 
 - [Getting started](https://github.com/aurigma/direct-mail-app-sample/wiki/Getting-started)
-- [Sample architecture]()
+- [Sample architecture](https://github.com/aurigma/direct-mail-app-sample/wiki/Sample-architecture)
 - [VDP](https://github.com/aurigma/direct-mail-app-sample/wiki/VDP-data)
