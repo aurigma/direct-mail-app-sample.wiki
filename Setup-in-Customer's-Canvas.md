@@ -52,7 +52,7 @@ To generate preview images, you need to upload mockups of special types to the C
 #### Add design custom fields (optional)
 You can also add a description to the product variant, for this you need to add a custom field with a description to the designs. Navigate to the **Designs** section, right-click a design, click **Properties** > **Fields** > **Add** > **Custom Field**, enter **description** to the **key** and corresponding text to the **value**. This description will be displayed on the **Choose a Template** page.
 
-![Editing custom fields of a design](https://github.com/user-attachments/assets/e567ab80-4d37-488b-a106-7130f81cb3a5)
+   ![Editing custom fields of a design](https://github.com/user-attachments/assets/85d113c9-5e6d-4eda-b00c-6d8f3b672f40)
 
 
 For more details about setting up products in Customer's Canvas, refer to the [documentation](https://customerscanvas.com/help/admin-guide/pim/creating-products.html).
