@@ -103,11 +103,11 @@ To build the backend:
 
 2. Install the dependencies:
 
-   `<a name="_int_2dhmubl3"></a>dotnet restore "./src/Aurigma.DirectMail.Sample.WebHost/Aurigma.DirectMail.Sample.WebHost.csproj"`
+   `dotnet restore "./src/Aurigma.DirectMail.Sample.WebHost/Aurigma.DirectMail.Sample.WebHost.csproj"`
 
 3. Build the project:
 
-   `<a name="_int_ssb8jh61"></a>dotnet build "./src/Aurigma.DirectMail.Sample.WebHost/Aurigma.DirectMail.Sample.WebHost.csproj" -c Release`
+   `dotnet build "./src/Aurigma.DirectMail.Sample.WebHost/Aurigma.DirectMail.Sample.WebHost.csproj" -c Release`
 
 4. Go to the build folder:
 
