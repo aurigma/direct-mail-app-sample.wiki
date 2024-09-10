@@ -1,3 +1,4 @@
+
 To make the app work, you need products. We have prepared a few products to work with, but you can delete them and create your own. Next, they need to be correctly linked to your tenant on the [Customer's Canvas Hub](https://customerscanvashub.com/). This is a very important part because our setup is quite complex.
 
 - [Upload assets to Customer's Canvas Hub](#upload-assets-to-customer-s-canvas-hub)
@@ -33,8 +34,15 @@ Configure [Options](https://customerscanvas.com/help/admin-guide/pim/editing-opt
    ![Editing product options](https://github.com/user-attachments/assets/da806ef5-71c0-4ea2-9d6e-6e59839eb77b)
 
 #### Connect designs and mockups to options
-Next, you need to connect designs and mockups to variants [Connect designs and mockups](https://customerscanvas.com/help/admin-guide/pim/connecting-assets-to-products.html) to the products.
-To connect assets to your product, navigate to Products, click the ellipsis, and then select Asset connections.
+You need to [Connect designs and mockups](https://customerscanvas.com/help/admin-guide/pim/connecting-assets-to-products.html) to variants to the products.
+
+First, let's select all the product variants for designs and mockups.
+To do so, open the product list, click the ellipsis in a product row, select Edit, click the Designs tab, and select all design options.
+Let's do the same for mockups: click the Mockup tab and select all mockup options.
+
+![pim-asset-connection-selecting-desings-mockups](https://github.com/user-attachments/assets/6a9d6a1f-410d-4d69-ad3a-5306d7e61cd2)
+
+Next, to connect assets to your product, navigate to Products, click the ellipsis, and then select Asset connections.
 
    ![pim-asset-connection](https://github.com/user-attachments/assets/bb14cd88-c39b-4f11-bff5-9ad710688124)
 
