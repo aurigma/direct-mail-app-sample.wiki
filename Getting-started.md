@@ -12,10 +12,15 @@ For more details about custom integrations, you can refer to the [documentation]
 ## Configuring the Application
 
 You can download the application from GitHub:
+```
+git clone https://github.com/aurigma/direct-mail-app-sample.git
+```
 
 You can run the application in Docker or build the code and run locally.
 
 ## Docker settings
+
+> :warning: **If you fill `docker-compose.yml` with sensitive data, avoid committing this file to the repository.**
 
 Before running the application in Docker, specify the database and Customer's Canvas parameters first.
 
@@ -28,6 +33,11 @@ In **docker-compose.yml** file:
     28.    PGADMIN_DEFAULT_EMAIL: '<YOUR_EMAIL>'
     29.    PGADMIN_DEFAULT_PASSWORD: '<MASTER_PG_ADMIN_PASSWORD>'
     ```
+**POSTGRES_PASSWORD** - This is the password used to connect the Backend application to the database
+
+ **POSTGRES_PASSWORD** - This is the password used when setting up the initial administrator account to log into pgAdmin and . This variable is required and must be set at launch time. Duplicate it in the connection string below
+
+ **PGADMIN_DEFAULT_EMAIL** - This is the email address used when setting up the initial administrator account to login to pgAdmin. This variable is required and must be set at launch time.
 
 - Database connection: **UserId** and **Password**
 
@@ -67,9 +77,33 @@ In **docker-compose.yml** file:
     ```
 
 ## Backend Settings
+If you want to run your app locally, you need to provide the app with some settings, such as your Canvas account (tenant) ID, your app's client ID/secret key, and some others. You can do this in two ways:
 
-Configure the backend in the file **/src/Aurigma.DirectMail.Sample.WebHost/appsettings.json**:
+  * Quick but dirty way - add the keys described below into **appsettings.json**
+  * Use the [ASP.NET Core app secrets](https://docs.microsoft.com/en-us/aspnet/core/security/app-secrets) functionality
 
+If you are not familiar to the secrets, it may be tempting to skip it and just use **appsettings.json**, but it is highly recommended spending a few minutes to learn how to deal with it. This way, you will avoid leaking sensitive data such as secret keys of your app to repos, etc. 
+
+In short, these are several methods how you deal with it: 
+
+  * Through Visual Studio - right click a solution and choose **Manage User Secrets**. It will open a **secrets.json** which works pretty much the same as **appsettings.json**.
+  * Through command line - first run `dotnet user-secrets init`, then add your secrets using `dotnet user-secrets set "CustomersCanvas:KEYNAME" "VALUE"`
+  * By editing the **secrets.json** in `%APPDATA%\Microsoft\UserSecrets\<user_secrets_id>\secrets.json`. See the article linked above for details.
+  
+### Secrets
+
+The sample app expects that the following app settings are available: 
+
+```
+dotnet user-secrets set "CustomersCanvas:TenantId" "123"
+dotnet user-secrets set "CustomersCanvas:StorefrontId" "12345"
+dotnet user-secrets set "CustomersCanvas:ApiGatewayUrl" "https://api.customerscanvashub.com"
+dotnet user-secrets set "CustomersCanvas:ClientSecret" "<YOUR CLIENT SECRET>"
+dotnet user-secrets set "CustomersCanvas:ClientId" "<YOUR CLIENT ID>"
+```
+
+### app.settings.json
+ > :warning: **If you fill app.settings.json with sensitive data, avoid committing this file to the repository.**
 ```json
 "DefaultConnection": "<Your connection string to postgreSql server>",
 "CustomersCanvas": {
