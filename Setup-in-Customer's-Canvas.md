@@ -2,13 +2,13 @@
 To make the app work, you need products. We have prepared a few products to work with, but you can delete them and create your own. Next, they need to be correctly linked to your tenant on the [Customer's Canvas Hub](https://customerscanvashub.com/). This is a very important part because our setup is quite complex.
 
 - [Upload assets to Customer's Canvas Hub](#upload-assets-to-customer-s-canvas-hub)
-- [Create a product in our system](#create-a-product-in-our-system)
+- [Create a product in Customer's Canvas](#create-a-product-in-customer-s-canvas)
   * [Create a product in Customer's Canvas Hub](#create-a-product-in-customer-s-canvas-hub)
   * [Configure options and variants](#configure-options-and-variants)
   * [Connect designs and mockups to options](#connect-designs-and-mockups-to-options)
   * [Add design custom fields (optional)](#add-design-custom-fields--optional-)
-- [Create a product via the backend API](#create-a-product-via-the-backend-api)
-- [Establish a connection of Direct Mail App product with the product in Customer's Canvas](#establish-a-connection-of-this-product-with-the-product-by-a-unique-identifier)
+- [Сreate a product in Direct mail app via the backend API](#-reate-a-product-in-direct-mail-app-via-the-backend-api)
+- [Establish a connection of Direct Mail App product  with the product in Customer's Canvas](#establish-a-connection-of-direct-mail-app-product--with-the-product-in-customer-s-canvas)
 - [Let's check if the product is connected](#let-s-check-if-the-product-is-connected)
 
 ### Upload assets to Customer's Canvas Hub
