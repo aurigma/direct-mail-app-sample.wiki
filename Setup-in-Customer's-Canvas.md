@@ -3,12 +3,12 @@ To make the app work, you need products. We have prepared a few products to work
 
 - [Upload assets to Customer's Canvas Hub](#upload-assets-to-customer-s-canvas-hub)
 - [Create a product in our system](#create-a-product-in-our-system)
-  * [Create a product](#create-a-product)
+  * [Create a product in Customer's Canvas Hub](#create-a-product-in-customer-s-canvas-hub)
   * [Configure options and variants](#configure-options-and-variants)
   * [Connect designs and mockups to options](#connect-designs-and-mockups-to-options)
   * [Add design custom fields (optional)](#add-design-custom-fields--optional-)
 - [Create a product via the backend API](#create-a-product-via-the-backend-api)
-- [Establish a connection of this product with the portal product by a unique identifier](#establish-a-connection-of-this-product-with-the-portal-product-by-a-unique-identifier)
+- [Establish a connection of Direct Mail App product with the product in Customer's Canvas](#establish-a-connection-of-this-product-with-the-product-by-a-unique-identifier)
 - [Let's check if the product is connected](#let-s-check-if-the-product-is-connected)
 
 ### Upload assets to Customer's Canvas Hub
@@ -19,11 +19,11 @@ Assets are the data used by Customer's Canvas to implement various web-to-print 
 You can manage these data in the Assets section of BackOffice. Your assets are separated by data type there, but the way you organize them, manipulate files, and so on is the same for all asset types. It is explained in detail in the [File manager](https://customerscanvas.com/help/admin-guide/manage-assets/file-manager.html) article.
    ![image](https://github.com/user-attachments/assets/bf805d12-22f9-45e3-abff-ebefea565d74)
 
-### Create a product in our system
+### Create a product in Customer's Canvas
 
 Before you start creating products, we recommend that you read the documentation on [PIM Module](https://customerscanvas.com/help/admin-guide/pim/intro.html)
-#### Create a product
-You need to create a product in the application with PIM products in Customer's Canvas:
+#### Create a product in Customer's Canvas Hub
+You need to create a PIM product in Customer's Canvas Hub:
 
 ![image](https://github.com/user-attachments/assets/4e2e5ebe-402b-481c-9eda-fdcb8eb64b0d)
 Fill in the fields: **Name**, **Description** and select **Personalization workflow** and **Processing pipeline**
@@ -57,8 +57,8 @@ You can also add a description to the product variant, for this you need to add 
 
 For more details about setting up products in Customer's Canvas, refer to the [documentation](https://customerscanvas.com/help/admin-guide/pim/creating-products.html).
 
-### Create a product via the backend API
-To create a product, you need to send a request for its creation to the Backend API, the easiest way to do this is through Swagger. To open it, add `/swagger` to the base URL Backend.  e.g.`http://localhost:8092/swagger`.
+### Сreate a product in Direct mail app via the backend API
+To create a product in Direct mail app, you need to send a request for its creation to the Backend API, the easiest way to do this is through Swagger. To open it, add `/swagger` to the base URL Backend.  e.g.`http://localhost:8092/swagger`.
 
 Next, send a POST request to the endpoint: `/api/direct-mail/v1/products` with body:
 ```
@@ -70,8 +70,8 @@ Next, send a POST request to the endpoint: `/api/direct-mail/v1/products` with b
 ```
 In response you will receive a model of the created product, remember its id, we will need it later.
 
-### Establish a connection of this product with the portal product by a unique identifier
-You need to associate products in the application with PIM products in Customer's Canvas:
+### Establish a connection of Direct Mail App product  with the product in Customer's Canvas
+You need to associate Direct Mail App products with PIM products in Customer's Canvas Hub:
 
 1. On the **Products** tab, select a product and click the **Links** tab.
 
