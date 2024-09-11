@@ -7,8 +7,8 @@ To make the app work, you need products. We have prepared a few products to work
   * [Configure options and variants](#configure-options-and-variants)
   * [Connect designs and mockups to options](#connect-designs-and-mockups-to-options)
   * [Add design custom fields (optional)](#add-design-custom-fields-optional)
-- [Сreate a product in Direct mail app via the backend API](#-reate-a-product-in-direct-mail-app-via-the-backend-api)
-- [Establish a connection of Direct Mail App product  with the product in Customer's Canvas](#establish-a-connection-of-direct-mail-app-product--with-the-product-in-customer-s-canvas)
+- [Сreate a product in Direct mail app via the backend API](#reate-a-product-in-direct-mail-app-via-the-backend-api)
+- [Establish a connection of Direct Mail App product  with the product in Customer's Canvas](#establish-a-connection-of-direct-mail-app-product-with-the-product-in-customer-s-canvas)
 - [Let's check if the product is connected](#let-s-check-if-the-product-is-connected)
 
 ### Upload assets to Customer's Canvas Hub
